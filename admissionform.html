@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admission Form - JOS School</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+    <div class="container pt-0">
+      <a class="text-decoration-none fs-3 text-dark fw-bold" href="./index.html">
+        <i class="fa-solid fa-graduation-cap text-warning fs-3"></i> JOS School
+      </a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item fs-5 me-2 dropdown">
+            <a
+              class="nav-link dropdown-toggle fw-normal"
+              href="index.html"
+              data-bs-toggle="dropdown"
+              role="button"
+              aria-expanded="false"
+            >
+              Home
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="./index.html#aboutus">About Us</a></li>
+              <li><a class="dropdown-item" href="./index.html#missionvission">Our Mission and Vision</a></li>
+              <li><a class="dropdown-item" href="./index.html#statistics">Statistics</a></li>
+              <li><a class="dropdown-item" href="./index.html#testimonal">Testimonials</a></li>
+            </ul>
+          </li>
+          <li class="nav-item fs-5 me-2">
+            <a class="nav-link fw-normal" href="./course.html">Courses</a>
+          </li>
+          <li class="nav-item fs-5 me-2">
+            <a class="nav-link fw-normal" href="./faculty.html">Faculty</a>
+          </li>
+          <li class="nav-item fs-5 me-3">
+            <a class="nav-link fw-normal" href="./contactform.html">Contact</a>
+          </li>
+          <li class="nav-item">
+            <button
+              type="button"
+              class="btn btn-warning rounded-4 px-4 py-2 fs-6 fw-normal"
+              data-bs-toggle="modal"
+              data-bs-target="#admissionModal"
+            >
+              Admissions
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="pt-5 my-3">
+    <section class="admission-banner text-dark">
+      <div class="container">
+        <h1 class="display-4 fw-bold mb-3 text-light">Admission Form</h1>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <div id="successMessage" class="success-message d-none">
+          <h4 class="mb-3">Thank you for applying!</h4>
+          <p class="mb-0">
+            Please prepare for your admission test. You will receive further information via email.
+          </p>
+        </div>
+
+        <div id="admissionForm" class="admission-container my-4">
+          <div class="row g-4 align-items-stretch">
+            <div class="col-lg-6 d-flex flex-column">
+              <h3 class="fw-bold text-dark">Apply Now</h3>
+              <p class="text-muted mb-4 lead">
+                Fill out the form to apply for admission. <br> All fields are required.
+                Start your child's educational journey with us today!
+              </p>
+              <div>
+                <img
+                  src="images/Summer-Cotton-Student-New-School-Uniform-Suit.avif"
+                  alt="Students"
+                  class="img-fluid rounded shadow-sm w-100"
+                  style="object-fit: cover; max-height: 400px"
+                />
+              </div>
+            </div>
+
+            <div class="col-lg-6 d-flex flex-column">
+              <form id="admissionFormElement" class="h-100 d-flex flex-column">
+                <div class="mb-3">
+                  <label for="fullName" class="form-label">Full Name <span class="text-danger">*</span></label>
+                  <input type="text" class="form-control" id="fullName" required />
+                </div>
+
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="dob" class="form-label">Date of Birth <span class="text-danger">*</span></label>
+                    <input type="date" class="form-control" id="dob" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="gender" class="form-label">Gender <span class="text-danger">*</span></label>
+                    <select class="form-select" id="gender" required>
+                      <option value="">Select</option>
+                      <option value="male">Male</option>
+                      <option value="female">Female</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="fatherName" class="form-label">Father's Name <span class="text-danger">*</span></label>
+                    <input type="text" class="form-control" id="fatherName" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="motherName" class="form-label">Mother's Name <span class="text-danger">*</span></label>
+                    <input type="text" class="form-control" id="motherName" required />
+                  </div>
+                </div>
+
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="phone" class="form-label">Parent Contact Number <span class="text-danger">*</span></label>
+                    <input type="tel" class="form-control" id="phone" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="grade" class="form-label">Grade Applying For <span class="text-danger">*</span></label>
+                    <select class="form-select" id="grade" required>
+                      <option value="">Select Grade</option>
+                      <option value="pre-school">Pre School (PG/Nursery/Prep)</option>
+                      <option value="class-1-5">Junior School (Class 1–5)</option>
+                      <option value="class-6-8">Middle School (Class 6–8)</option>
+                      <option value="class-9-10">Matric School (Class 9–10)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="address" class="form-label">Full Address <span class="text-danger">*</span></label>
+                  <textarea class="form-control" id="address" rows="2" required></textarea>
+                </div>
+
+                <div class="mb-3">
+                  <label for="documents" class="form-label">Upload Documents (B-Form)</label>
+                  <input type="file" class="form-control" id="documents" multiple required />
+                  <small class="text-muted">upload in PNG ,JPG, pdf</small>
+                </div>
+
+                <div class="mt-auto text-center pt-2">
+                  <button type="submit" class="btn btn-warning btn-lg px-5 fw-bold">
+                    Submit Application
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white py-4 mt-5">
+    <div class="container text-center">
+      <p class="mb-0">&copy; 2025 JOS School. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div
+    class="modal fade"
+    id="admissionModal"
+    tabindex="-1"
+    aria-labelledby="admissionModalLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4 shadow-lg">
+        <div class="position-relative">
+          <img
+            src="images/imgi_9_academics.jpg"
+            class="img-fluid rounded-top"
+            alt="Students in Classroom"
+          />
+        </div>
+        <div class="modal-body p-4">
+          <h4 class="fw-bold text-primary mb-3">ADMISSIONS OPEN FOR 2025</h4>
+          <p class="mb-4">
+            JOS School is now accepting applications for the upcoming academic year. We welcome motivated learners from all backgrounds to join our vibrant community of students, educators, and lifelong learners.
+          </p>
+          <div class="d-grid">
+            <a
+              href="admissionform.html"
+              class="btn btn-warning rounded-pill py-3 fw-bold fs-5 animate-pop"
+            >
+              APPLY NOW
+            </a>
+          </div>
+        </div>
+        <div class="modal-footer border-0 pb-4 px-4">
+          <small class="text-muted">www.josschool.edu</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
